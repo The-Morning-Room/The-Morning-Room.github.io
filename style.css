@@ -62,3 +62,14 @@ footer a{color:var(--sun)}footer p{margin:0}
  .dado .wrap,.topics{grid-template-columns:1fr}.list li{grid-template-columns:1fr}
  .events li{grid-template-columns:1fr auto}.events li>div{grid-column:1/-1}
 }
+/* Long articles with jump links */
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.article h2{margin-top:4rem;scroll-margin-top:1.5rem}
+.article h3{margin:1.7rem 0 .3rem}
+.article .list h3{margin:0 0 .2rem}
+.jump li{align-items:baseline}
+.date{font-size:1.25rem;font-style:italic;color:var(--madder)}
+.jump h3 a{font-size:1.45rem}
+.plain{max-width:40rem;padding-left:1.2rem;margin:0 0 1.1rem}
+.plain li{margin-bottom:.4rem}
